@@ -87,6 +87,9 @@ Also familiar with: PyTorch, TensorFlow, Playwright, C and C++.
 ## Recent activity
 
 <!-- ACTIVITY_STREAM_START -->
+- Opened PR <a href="https://github.com/Shaan-alpha/Skill-Issue/pull/169">"docs: close out v1.0.18 (tagged + released)"</a> in <b><a href="https://github.com/Shaan-alpha/Skill-Issue">Skill-Issue</a></b> (merged, Dec 01, 2026)
+- Opened PR <a href="https://github.com/Shaan-alpha/Skill-Issue/pull/168">"fix(deps): cross-spawn 7.1.2 and glob 13.0.7 (v1.0.18 follow-up)"</a> in <b><a href="https://github.com/Shaan-alpha/Skill-Issue">Skill-Issue</a></b> (merged, Dec 01, 2026)
+- Opened PR <a href="https://github.com/Shaan-alpha/Skill-Issue/pull/162">"fix: v1.0.18 security patch (Next.js 16.4.6, opentelemetry-api 1.45.2, happy-dom 21)"</a> in <b><a href="https://github.com/Shaan-alpha/Skill-Issue">Skill-Issue</a></b> (merged, Dec 01, 2026)
 - Pushed to <b><a href="https://github.com/Shaan-alpha/Portfolio">Portfolio</a></b> (Nov 22, 2026)
 - Pushed to <b><a href="https://github.com/Shaan-alpha/AI-Reel-Factory">AI-Reel-Factory</a></b> (Nov 13, 2026)
 <!-- ACTIVITY_STREAM_END -->
