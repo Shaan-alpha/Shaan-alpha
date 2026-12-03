@@ -1,8 +1,8 @@
 <p><a href="https://shaansatsangi.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shaan-alpha/Shaan-alpha/main/assets/header-dark.svg?v=4">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shaan-alpha/Shaan-alpha/main/assets/header-light.svg?v=4">
-    <img src="https://raw.githubusercontent.com/Shaan-alpha/Shaan-alpha/main/assets/header-light.svg?v=4" width="100%" alt="shaansatsangi.com: Shaan Satsangi, AI systems engineer in Jaipur, India. Diagram of a five-step pipeline: input, model (in yellow), guards, human approval, ship.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shaan-alpha/Shaan-alpha/main/assets/header-dark.svg?v=5">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shaan-alpha/Shaan-alpha/main/assets/header-light.svg?v=5">
+    <img src="https://raw.githubusercontent.com/Shaan-alpha/Shaan-alpha/main/assets/header-light.svg?v=5" width="100%" alt="shaansatsangi.com: Shaan Satsangi, AI systems engineer in Kota, India. Diagram of a five-step pipeline: input, model (in yellow), guards, human approval, ship.">
   </picture>
 </a></p>
 
