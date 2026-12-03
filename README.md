@@ -64,8 +64,6 @@ Merged upstream:
 - [Narwhals #3697](https://github.com/narwhals-dev/narwhals/pull/3697): added a `maintain_order` option to `list.unique`, wired through the DuckDB, Ibis and Spark-like backends, with tests. Narwhals is the dataframe layer behind Altair, Bokeh and LightGBM.
 - [ha-mcp #1670](https://github.com/homeassistant-ai/ha-mcp/pull/1670), the community Home Assistant MCP server: fixed restarts through a reverse proxy being reported as failures.
 
-Open, not yet merged (checked 31 Oct 2026): [Ollama #16715](https://github.com/ollama/ollama/pull/16715), [Supabase #46915](https://github.com/supabase/supabase/pull/46915), [Helm #32250](https://github.com/helm/helm/pull/32250), [dbt #12952](https://github.com/dbt-labs/dbt/pull/12952), [LangChain Google #1950](https://github.com/langchain-ai/langchain-google/pull/1950) and [LangChain Google #1840](https://github.com/langchain-ai/langchain-google/pull/1840).
-
 ## Tools
 
 - **AI and retrieval:** LangGraph, Gemini function calling, Groq, MCP, ONNX embeddings, FAISS, Ollama, Whisper, OpenCV, scikit-learn
